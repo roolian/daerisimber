@@ -64,13 +64,14 @@ The theme includes a CLI tool named Nestor to streamline development. Use `php n
      - **Component** - For reusable UI components (buttons, cards)
      - **Query** - For dynamic content blocks (post lists, archives)
      - **Module** - For blocks within existing modules
-  3. **Module selection** - If you selected "Module" category, choose which module to add the block to
+  3. **Module selection** - If you selected "Module" category, choose which module to add the block to, then its inserter category
+  4. **PHP model** - Whether to create a model class (no by default)
 
   The command automatically generates:
   - **Block directory** in `src/blocks/{category}/{slug}/` (or `src/modules/{module}/blocks/{slug}/` for modules)
-  - **block.json** - Block registration configuration with metadata, category, icon, and ACF settings
+  - **block.json** - Block registration (apiVersion 3, ACF block version 3), using the namespace of the theme's existing blocks
   - **{slug}.twig** - Twig template file for rendering the block's HTML output
-  - **{BlockName}BlockModel.php** - PHP model class extending `BlockModel` to handle data preparation and business logic
+  - **{BlockName}BlockModel.php** - Optional PHP model class extending `BlockModel` to prepare data in `before_render()`
   - **acf.json** - ACF field group definition with a sample "title" field, automatically linked to the block
 
   Example workflow:
@@ -81,6 +82,21 @@ The theme includes a CLI tool named Nestor to streamline development. Use `php n
   # Select "Component" as category
   # Block created at: src/blocks/component/feature-card/
   ```
+
+#### Module Management
+
+- **`module:create`** - Creates a new module in `src/modules/{ModuleName}/`
+
+  ```bash
+  php nestor module:create
+  ```
+
+  This interactive command will prompt you for:
+  1. **Module name** - e.g. "Events", gives the `Theme\Modules\Events\EventsModule` class
+  2. **Custom post type** - Optional: slug, plural and singular labels, gender (French labels are generated) and dashicon
+  3. **Activation** - Adds the module to the `modules` list of `src/config/app.php` (yes by default)
+
+  Add blocks to the module with `block:create` and the "Module" category.
 
 #### View Management
 
@@ -156,6 +172,8 @@ You can create a folder variant/ containing twig template files in your block fo
 Modules are self-contained features that can include custom post types, ACF fields, and blocks. The theme provides a `BaseModule` class to simplify module development.
 
 #### Creating a Module
+
+Use `php nestor module:create`, or by hand:
 
 1. Create a new directory in `src/modules/{ModuleName}/`
 2. Create a module class extending `BaseModule`:

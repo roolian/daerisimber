@@ -21,5 +21,6 @@ return [
     'commands' => [
         Daerisimber\Console\ViewPublishCommand::class,
         Daerisimber\Console\CreateBlockCommand::class,
+        Daerisimber\Console\CreateModuleCommand::class,
     ]
 ];
