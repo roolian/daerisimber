@@ -2,13 +2,9 @@
 
 use Timber\Timber;
 use Daerisimber\Services\Plugins\ACF\BlockModel;
-use Theme\Modules\Faq\Utils\YoastFaqGraphPiece;
 
 class FaqPageBlockModel extends BlockModel
 {
-    public function __construct()
-    {
-    }
     public function before_render(): void
     {
         $faqList = [];
