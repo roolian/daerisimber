@@ -16,7 +16,7 @@
     ],
     "require": {
         "php": ">=8.2",
-        "daerisimber/library": "^1.5.1",
+        "daerisimber/library": "^1.6.0",
         "phlak/config": "^8.0 || ^10.0",
         "timber/timber": "^2.0"
     },

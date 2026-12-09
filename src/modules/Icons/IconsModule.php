@@ -2,9 +2,10 @@
 
 namespace Theme\Modules\Icons;
 
+use Daerisimber\Modules\BaseModule;
 use Daerisimber\Services\Helper;
 
-class IconsModule
+class IconsModule extends BaseModule
 {
     public function __construct()
     {

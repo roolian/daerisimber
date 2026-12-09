@@ -4,9 +4,10 @@ declare(strict_types=1);
 
 namespace Theme\Modules;
 
+use Daerisimber\Modules\BaseModule;
 use Twig\TwigFunction;
 
-class SiteModule
+class SiteModule extends BaseModule
 {
     private ?array $colorPalette = null;
 
