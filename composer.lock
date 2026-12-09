@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2ac1208e6b1ffc4c8542f12bde9158bb",
+    "content-hash": "1aafb11d789c60cab06bc599c95deabd",
     "packages": [
         {
             "name": "daerisimber/library",
-            "version": "1.2.6",
+            "version": "1.2.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roolian/daerisimber-library.git",
-                "reference": "47693296a68e53641c4a5d4aa5cfd7483a7606d4"
+                "reference": "65dbfe67442164f81c9b1e02d9fd78f547f960a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roolian/daerisimber-library/zipball/47693296a68e53641c4a5d4aa5cfd7483a7606d4",
-                "reference": "47693296a68e53641c4a5d4aa5cfd7483a7606d4",
+                "url": "https://api.github.com/repos/roolian/daerisimber-library/zipball/65dbfe67442164f81c9b1e02d9fd78f547f960a2",
+                "reference": "65dbfe67442164f81c9b1e02d9fd78f547f960a2",
                 "shasum": ""
             },
             "require": {
@@ -25,7 +25,7 @@
                 "timber/timber": "^2.2"
             },
             "require-dev": {
-                "hellonico/timber-dump-extension": "^2.0",
+                "hellonico/timber-dump-extension": "^3.0",
                 "symfony/console": "^6.4"
             },
             "type": "library",
@@ -46,10 +46,10 @@
             "description": "Library used by daerisimber theme.",
             "support": {
                 "issues": "https://github.com/roolian/daerisimber-library/issues",
-                "source": "https://github.com/roolian/daerisimber-library/tree/1.2.6"
+                "source": "https://github.com/roolian/daerisimber-library/tree/1.2.7"
             },
-            "time": "2026-11-19T10:37:38+00:00",
-            "published-time": "2026-11-19T10:39:09+00:00"
+            "time": "2026-12-09T12:38:26+00:00",
+            "published-time": "2026-12-09T12:38:34+00:00"
         },
         {
             "name": "internal/toml",
