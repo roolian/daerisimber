@@ -90,7 +90,6 @@ const SwiperModule = {
             };
 
             const leave = () => {
-                console.log("leave", isPlaying, duration, distanceRatio);
                 // pause animation on mouse leave
                 if (!isPlaying) {
                     const index = swiperInstance.previousIndex > swiperInstance.activeIndex ? swiperInstance.previousIndex : swiperInstance.activeIndex;
