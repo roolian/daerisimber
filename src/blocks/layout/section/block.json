@@ -7,7 +7,7 @@
     "acf": {
         "blockVersion": 3
     },
-    "keyords": ["section", "layout"],
+    "keywords": ["section", "layout"],
     "supports": {
       "align": false,
       "jsx": true,

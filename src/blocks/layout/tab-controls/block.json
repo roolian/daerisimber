@@ -4,9 +4,9 @@
     "title": "Onglets - Zone de contrôle",
     "description": "Ajouter les onglet de controle d'un affichage controlé",
     "category": "drs_layout",
-    "keyords": ["tab", "onglet", "interaction"],
+    "keywords": ["tab", "onglet", "interaction"],
     "acf": {
-        "mode": "preview"
+        "blockVersion": 3
     },
     "supports": {
         "align": ["wide", "full"],

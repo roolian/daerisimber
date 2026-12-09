@@ -4,12 +4,12 @@
     "title": "Liste à points",
     "description": "Ajouter une liste à points",
     "category": "drs_component",
-    "keyords": [
+    "keywords": [
         "liste",
         "points"
     ],
     "acf": {
-        "mode": "preview"
+        "blockVersion": 3
     },
     "supports": {
         "align": false,

@@ -4,9 +4,9 @@
     "title": "Groupe de boutons",
     "description": "Ajouter un ou plusieurs boutons mis en forme",
     "category": "drs_layout",
-    "keyords": ["button", "bouton", "interaction", "link", "lien", "group"],
+    "keywords": ["button", "bouton", "interaction", "link", "lien", "group"],
     "acf": {
-      "mode": "preview"
+      "blockVersion": 3
     },
     "supports": {
       "align": ["left", "center", "right"],

@@ -6,7 +6,7 @@
     "keywords": ["testimony", "témoignage"],
     "category": "drs_query",
     "acf": {
-        "mode": "preview"
+        "blockVersion": 3
     },
     "supports": {
         "align": [],

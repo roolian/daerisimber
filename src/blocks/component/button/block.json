@@ -4,7 +4,7 @@
     "title": "Bouton",
     "description": "Ajouter un bouton",
     "category": "drs_component",
-    "keyords": [
+    "keywords": [
         "button",
         "bouton",
         "interaction",
@@ -12,7 +12,7 @@
         "lien"
     ],
     "acf": {
-        "mode": "preview"
+        "blockVersion": 3
     },
     "supports": {
         "align": false,

@@ -5,7 +5,7 @@
   "description": "Ajoute une liste de contenu",
   "category": "drs_query",
   "acf": {
-    "mode": "preview"
+    "blockVersion": 3
   },
   "supports": {
     "align": false,

@@ -4,9 +4,9 @@
     "title": "Spacer responsive",
     "description": "Espacement responsive pour avoir des écarts uniformes entre les blocs",
     "category": "drs_layout",
-    "keyords": ["section", "layout", "spacer", "espace", "marge"],
+    "keywords": ["section", "layout", "spacer", "espace", "marge"],
     "acf": {
-      "mode": "preview"
+      "blockVersion": 3
     },
     "supports": {
       "align": false,

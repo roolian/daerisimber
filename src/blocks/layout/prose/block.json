@@ -4,9 +4,9 @@
     "title": "Prose",
     "description": "Ajouter du texte qui sera mis en forme automatiquement",
     "category": "drs_layout",
-    "keyords": ["section", "layout", "text", "format", "prose"],
+    "keywords": ["section", "layout", "text", "format", "prose"],
     "acf": {
-      "mode": "preview"
+      "blockVersion": 3
     },
     "supports": {
       "align": ["wide", "full"],
