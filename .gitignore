@@ -3,6 +3,6 @@
 /vendor/
 *.log
 .DS_Store
-/theme/assets/dist/
+/hot
 .phpunit.result.cache
 .phpunit.cache/test-results

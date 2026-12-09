@@ -1,5 +1,4 @@
 {
-  "environment": "production",
   "dest": "./dist",
   "entries": {
     "main": "./src/assets/main.js",

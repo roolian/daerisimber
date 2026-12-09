@@ -96,9 +96,9 @@ Live reload is enabled by default with vite.
 
 Vite config is located in ./vite.json.
 
-`environment` variable in this file is read by this WP theme to know if it load assets from HMR or not.
+While `npm run dev` runs, the Vite dev server writes its URL to a `hot` file at the theme root and removes it on exit. When this file exists, the theme loads assets from the dev server (HMR); otherwise it always loads the built assets from `dist/`.
 
-`environment` variable is set automatically when running `npm run build` (environment = production) or `npm run dev` (environment = development).
+The `hot` file is ignored by git. Never deploy the theme folder while the dev server is running.
 
 ### Wordpress theme config
 

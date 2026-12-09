@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import { writeFile, readFileSync, writeFileSync } from "fs";
+import { writeFile, readFileSync, writeFileSync, rmSync } from "fs";
 import tailwindcss from "@tailwindcss/vite";
 import viteConfig from "./vite.json";
 import themeConfig from "./theme/theme.js";
@@ -31,14 +31,23 @@ export default defineConfig(({ mode, command }) => {
       tailwindcss(),
       {
         name: "build-script",
+        // The "hot" file tells WordPress to load assets from the dev server, only while it runs
+        configureServer(devServer) {
+          const pathHot = "./hot";
+          const removeHot = () => rmSync(pathHot, { force: true });
+          devServer.httpServer?.once("listening", () => {
+            const protocol = server.https ? "https" : "http";
+            const { port } = devServer.httpServer.address();
+            writeFileSync(pathHot, `${protocol}://${server.hmr.host}:${port}`);
+          });
+          devServer.httpServer?.once("close", removeHot);
+          process.once("exit", removeHot);
+          for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"]) {
+            process.once(signal, () => process.exit());
+          }
+        },
         buildStart(options) {
-          const wantedViteConfig = { ...viteConfig };
-          wantedViteConfig.environment =
-            command === "build" ? "production" : "development";
-          const viteConfigWrite =
-            viteConfig.environment != wantedViteConfig.environment;
           const pathTheme = "./theme.json";
-          const pathVite = "./vite.json";
 
           if (command === "build") {
             writeFile(
@@ -53,23 +62,6 @@ export default defineConfig(({ mode, command }) => {
                   return;
                 }
                 console.log(pathTheme + " succefully generated");
-              },
-            );
-          }
-
-          if (viteConfigWrite) {
-            writeFile(
-              pathVite,
-              JSON.stringify(wantedViteConfig, null, 2),
-              (error) => {
-                if (error) {
-                  console.log(
-                    "An error has occurred at vite.json creation",
-                    error,
-                  );
-                  return;
-                }
-                console.log(pathVite + " succefully generated");
               },
             );
           }

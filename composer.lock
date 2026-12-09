@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1aafb11d789c60cab06bc599c95deabd",
+    "content-hash": "1def1f12b3e783dec29aceccdbd416f3",
     "packages": [
         {
             "name": "daerisimber/library",
-            "version": "1.2.7",
+            "version": "1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roolian/daerisimber-library.git",
-                "reference": "65dbfe67442164f81c9b1e02d9fd78f547f960a2"
+                "reference": "163972f4d407a6764d4cf8186f972344f504fcf0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roolian/daerisimber-library/zipball/65dbfe67442164f81c9b1e02d9fd78f547f960a2",
-                "reference": "65dbfe67442164f81c9b1e02d9fd78f547f960a2",
+                "url": "https://api.github.com/repos/roolian/daerisimber-library/zipball/163972f4d407a6764d4cf8186f972344f504fcf0",
+                "reference": "163972f4d407a6764d4cf8186f972344f504fcf0",
                 "shasum": ""
             },
             "require": {
@@ -46,10 +46,10 @@
             "description": "Library used by daerisimber theme.",
             "support": {
                 "issues": "https://github.com/roolian/daerisimber-library/issues",
-                "source": "https://github.com/roolian/daerisimber-library/tree/1.2.7"
+                "source": "https://github.com/roolian/daerisimber-library/tree/1.3.0"
             },
-            "time": "2026-12-09T12:38:26+00:00",
-            "published-time": "2026-12-09T12:38:34+00:00"
+            "time": "2026-12-09T12:43:40+00:00",
+            "published-time": "2026-12-09T12:43:46+00:00"
         },
         {
             "name": "internal/toml",
